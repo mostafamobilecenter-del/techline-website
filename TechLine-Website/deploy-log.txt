@@ -1,0 +1,7 @@
+started Sun 12/06/2026  0:02:00.26 
+C:\Program Files\nodejs\node.exe
+using npx firebase-tools 
+[33m[1m! [22m[39m Request to https://firebasehosting.googleapis.com/v1beta1/projects/592623731578/sites?siteId=techline-online&validateOnly=true had HTTP Error: 409, Site `projects/592623731578/sites/techline-online` already exists.
+[34m?[39m [1mPlease provide an unique, URL-friendly id for your site. Your site's URL will [22m
+[1mbe <site-id>.web.app. We recommend using letters, numbers, and hyphens (e.g. [22m
+[1m"{project-id}-{random-hash}"):[22m[2A[189G
